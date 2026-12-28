@@ -2,7 +2,55 @@
   "version": 1,
   "palmares": [
     { "id": "grammy-dance", "month": "2026-12" },
-    { "id": "grammy-country", "month": "2027-01" }
+    { "id": "grammy-country", "month": "2027-01" },
+    { "id": "grammy-alternative", "month": "2026-12",
+      "title": "Grammy · Best Alternative Album",
+      "category": "Best Alternative Album",
+      "shortTitle": "Grammy · Alternative",
+      "blurb": "The year's best alternative album.",
+      "fr": { "title": "Grammy · Meilleur album alternatif",
+              "category": "Meilleur album alternatif",
+              "shortTitle": "Grammy · Alternative",
+              "blurb": "Le meilleur album alternatif de l'année." },
+      "org": "Grammy", "kind": "albums",
+      "items": [
+        {"t": "I Do Not Want What I Haven't Got", "a": "Sinéad O'Connor", "y": 1991},
+        {"t": "Out of Time", "a": "R.E.M.", "y": 1992},
+        {"t": "Bone Machine", "a": "Tom Waits", "y": 1993},
+        {"t": "Zooropa", "a": "U2", "y": 1994},
+        {"t": "Dookie", "a": "Green Day", "y": 1995},
+        {"t": "MTV Unplugged in New York", "a": "Nirvana", "y": 1996},
+        {"t": "Odelay", "a": "Beck", "y": 1997},
+        {"t": "OK Computer", "a": "Radiohead", "y": 1998},
+        {"t": "Hello Nasty", "a": "Beastie Boys", "y": 1999},
+        {"t": "Mutations", "a": "Beck", "y": 2000},
+        {"t": "Kid A", "a": "Radiohead", "y": 2001},
+        {"t": "Parachutes", "a": "Coldplay", "y": 2002},
+        {"t": "A Rush of Blood to the Head", "a": "Coldplay", "y": 2003},
+        {"t": "Elephant", "a": "The White Stripes", "y": 2004},
+        {"t": "A Ghost Is Born", "a": "Wilco", "y": 2005},
+        {"t": "Get Behind Me Satan", "a": "The White Stripes", "y": 2006},
+        {"t": "St. Elsewhere", "a": "Gnarls Barkley", "y": 2007},
+        {"t": "Icky Thump", "a": "The White Stripes", "y": 2008},
+        {"t": "In Rainbows", "a": "Radiohead", "y": 2009},
+        {"t": "Wolfgang Amadeus Phoenix", "a": "Phoenix", "y": 2010},
+        {"t": "Brothers", "a": "The Black Keys", "y": 2011},
+        {"t": "Bon Iver", "a": "Bon Iver", "y": 2012},
+        {"t": "Making Mirrors", "a": "Gotye", "y": 2013},
+        {"t": "Modern Vampires of the City", "a": "Vampire Weekend", "y": 2014},
+        {"t": "St. Vincent", "a": "St. Vincent", "y": 2015},
+        {"t": "Sound & Color", "a": "Alabama Shakes", "y": 2016},
+        {"t": "Blackstar", "a": "David Bowie", "y": 2017},
+        {"t": "Sleep Well Beast", "a": "The National", "y": 2018},
+        {"t": "Colors", "a": "Beck", "y": 2019},
+        {"t": "Father of the Bride", "a": "Vampire Weekend", "y": 2020},
+        {"t": "Fetch the Bolt Cutters", "a": "Fiona Apple", "y": 2021},
+        {"t": "Daddy's Home", "a": "St. Vincent", "y": 2022},
+        {"t": "Wet Leg", "a": "Wet Leg", "y": 2023},
+        {"t": "The Record", "a": "Boygenius", "y": 2024},
+        {"t": "All Born Screaming", "a": "St. Vincent", "y": 2025},
+        {"t": "Songs of a Lost World", "a": "The Cure", "y": 2026}
+      ] }
   ],
   "news": [],
   "message": null
@@ -24,6 +72,11 @@
 //                       "items": [ { "t": "Kind of Blue", "a": "Miles Davis", "y": 1959 } ] }
 //   kind : "albums" ou "tracks"   ·   org : Billboard, Grammy, Oscar…
 //   Rien : "palmares": []  (Électro et Country sortent quand même à leur date)
+//
+// ── DEUX LANGUES ──
+//   Textes de base en anglais, puis "fr": { … } avec les mêmes champs traduits.
+//   Palmarès : title, category, shortTitle, blurb   ·   Actu : title, body
+//   Message : text. Les versions 1.0.3 et avant affichent toujours l'anglais.
 //
 // ── ACTUS (en haut d'Explore) ──
 //   { "id": "noel-2026", "date": "2026-12-24", "title": "Joyeux Noël",
